@@ -1,7 +1,11 @@
 {
-  "generation": 12,
+  "generation": 13,
   "schema_version": 1,
   "state": {
+    "audi-sport-quattro-84-25053200_411033": {
+      "delivery": {},
+      "stock_status": "out_of_stock"
+    },
     "dodge-dart-68-25045674_411033": {
       "delivery": {},
       "stock_status": "out_of_stock"
@@ -31,5 +35,5 @@
       "stock_status": "out_of_stock"
     }
   },
-  "updated_at": "2026-12-24T10:53:46.556604+00:00"
+  "updated_at": "2026-12-24T10:53:51.549923+00:00"
 }
