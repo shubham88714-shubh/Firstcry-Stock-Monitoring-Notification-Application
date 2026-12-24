@@ -1,23 +1,6 @@
 {
-  "generation": 4,
+  "generation": 5,
   "schema_version": 1,
-  "state": {
-    "ferrari-sf90-stradale-23075648_411057": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
-    "nissan-skyline-bnr34-25045161_411057": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
-    "nissan-skyline-ht-2000gt-x-24776061_411057": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
-    "porsche-928s-1983-23074617_411057": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    }
-  },
-  "updated_at": "2026-12-24T10:23:28.769739+00:00"
+  "state": {},
+  "updated_at": "2026-12-24T10:53:17.576729+00:00"
 }
