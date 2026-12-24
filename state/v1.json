@@ -1,7 +1,11 @@
 {
-  "generation": 10,
+  "generation": 11,
   "schema_version": 1,
   "state": {
+    "dodge-dart-68-25045674_411033": {
+      "delivery": {},
+      "stock_status": "out_of_stock"
+    },
     "ferrari-sf90-stradale-23075648_411033": {
       "delivery": {},
       "stock_status": "out_of_stock"
@@ -23,5 +27,5 @@
       "stock_status": "out_of_stock"
     }
   },
-  "updated_at": "2026-12-24T10:53:36.802851+00:00"
+  "updated_at": "2026-12-24T10:53:41.685091+00:00"
 }
