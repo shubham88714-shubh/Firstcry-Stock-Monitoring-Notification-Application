@@ -1,6 +1,11 @@
 {
-  "generation": 5,
+  "generation": 6,
   "schema_version": 1,
-  "state": {},
-  "updated_at": "2026-12-24T10:53:17.576729+00:00"
+  "state": {
+    "nissan-skyline-bnr34-25045161_411033": {
+      "delivery": {},
+      "stock_status": "out_of_stock"
+    }
+  },
+  "updated_at": "2026-12-24T10:53:19.067233+00:00"
 }
