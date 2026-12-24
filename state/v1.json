@@ -1,5 +1,5 @@
 {
-  "generation": 13,
+  "generation": 14,
   "schema_version": 1,
   "state": {
     "audi-sport-quattro-84-25053200_411033": {
@@ -30,10 +30,14 @@
       "delivery": {},
       "stock_status": "out_of_stock"
     },
+    "oracle-red-bull-f1-22-24961455_411033": {
+      "delivery": {},
+      "stock_status": "out_of_stock"
+    },
     "porsche-928s-1983-23074617_411033": {
       "delivery": {},
       "stock_status": "out_of_stock"
     }
   },
-  "updated_at": "2026-12-24T10:53:51.549923+00:00"
+  "updated_at": "2026-12-24T10:53:56.329386+00:00"
 }
