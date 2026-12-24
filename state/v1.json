@@ -1,11 +1,15 @@
 {
-  "generation": 6,
+  "generation": 7,
   "schema_version": 1,
   "state": {
     "nissan-skyline-bnr34-25045161_411033": {
       "delivery": {},
       "stock_status": "out_of_stock"
+    },
+    "porsche-928s-1983-23074617_411033": {
+      "delivery": {},
+      "stock_status": "out_of_stock"
     }
   },
-  "updated_at": "2026-12-24T10:53:19.067233+00:00"
+  "updated_at": "2026-12-24T10:53:23.524449+00:00"
 }
