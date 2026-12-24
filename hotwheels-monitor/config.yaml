@@ -32,6 +32,11 @@ products:
 
   - id: lincoln-continental-64-25045679
     title: "Hot Wheels '64 Lincoln Continental - Best in Class 38/250 Purple"
-    url: "
+    url: "https://www.firstcry.com/hot-wheels/hot-wheels-64-lincoln-continental-die-cast-model-best-in-class-series-38-250-purple/25045679/product-detail"
+    pincode: "411033"
 
+  - id: audi-sport-quattro-84-25053200
+    title: "Hot Wheels '84 Audi Sport quattro - HW Dirt 2/250 Dark Green"
+    url: "https://www.firstcry.com/hot-wheels/hot-wheels-84-audi-sport-quattro-die-cast-car-hw-dirt-series-2-250-dark-green/25053200/product-detail"
+    pincode: "411033"
 delay_between_requests: 3
