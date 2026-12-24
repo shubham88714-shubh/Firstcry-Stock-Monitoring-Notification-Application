@@ -39,4 +39,10 @@ products:
     title: "Hot Wheels '84 Audi Sport quattro - HW Dirt 2/250 Dark Green"
     url: "https://www.firstcry.com/hot-wheels/hot-wheels-84-audi-sport-quattro-die-cast-car-hw-dirt-series-2-250-dark-green/25053200/product-detail"
     pincode: "411033"
+
+  - id: oracle-red-bull-f1-22-24961455
+    title: "Hot Wheels Premium F1 Oracle Red Bull Racing #22 Navy Blue"
+    url: "https://www.firstcry.com/hot-wheels/hot-wheels-premium-f1-race-team-oracle-red-bull-racing-22-die-cast-toy-car-navy-blue/24961455/product-detail"
+    pincode: "411033"
+
 delay_between_requests: 3
