@@ -58,7 +58,7 @@ def _first_marker(text: str, markers: tuple[str, ...]) -> str | None:
 
 
 def classify_stock_text(text: str) -> StockClassification:
-    """Classify visible page text without guessing when signals are absent."""
+    """Classify visible page text, prioritizing active in-stock buttons over stray page text."""
     normalized = _normalize(text)
     if not normalized:
         return StockClassification(StockStatus.UNKNOWN, "empty_page")
@@ -67,13 +67,13 @@ def classify_stock_text(text: str) -> StockClassification:
     if marker:
         return StockClassification(StockStatus.UNKNOWN, "blocked_or_error_page", marker)
 
-    marker = _first_marker(normalized, OUT_OF_STOCK_MARKERS)
-    if marker:
-        return StockClassification(StockStatus.OUT_OF_STOCK, "out_of_stock_signal", marker)
-
     marker = _first_marker(normalized, IN_STOCK_MARKERS)
     if marker:
         return StockClassification(StockStatus.IN_STOCK, "in_stock_signal", marker)
+
+    marker = _first_marker(normalized, OUT_OF_STOCK_MARKERS)
+    if marker:
+        return StockClassification(StockStatus.OUT_OF_STOCK, "out_of_stock_signal", marker)
 
     return StockClassification(StockStatus.UNKNOWN, "no_known_stock_signal")
 
