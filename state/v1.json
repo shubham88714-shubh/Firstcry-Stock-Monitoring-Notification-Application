@@ -1,11 +1,15 @@
 {
-  "generation": 17,
+  "generation": 18,
   "schema_version": 1,
   "state": {
     "oracle-red-bull-f1-22-24961455-f1_411033": {
       "delivery": {},
       "stock_status": "out_of_stock"
+    },
+    "test-babyhug-diapers-xl-9356371_411033": {
+      "delivery": {},
+      "stock_status": "out_of_stock"
     }
   },
-  "updated_at": "2026-12-25T06:29:20.477511+00:00"
+  "updated_at": "2026-12-25T06:47:01.103426+00:00"
 }
