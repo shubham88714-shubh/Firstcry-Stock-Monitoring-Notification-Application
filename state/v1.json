@@ -1,43 +1,11 @@
 {
-  "generation": 14,
+  "generation": 15,
   "schema_version": 1,
   "state": {
-    "audi-sport-quattro-84-25053200_411033": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
-    "dodge-dart-68-25045674_411033": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
-    "ferrari-sf90-stradale-23075648_411033": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
-    "lincoln-continental-64-25045679_411033": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
-    "mclaren-w1-24775936_411033": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
-    "nissan-skyline-bnr34-25045161_411033": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
-    "nissan-skyline-ht-2000gt-x-24776061_411033": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
     "oracle-red-bull-f1-22-24961455_411033": {
-      "delivery": {},
-      "stock_status": "out_of_stock"
-    },
-    "porsche-928s-1983-23074617_411033": {
       "delivery": {},
       "stock_status": "out_of_stock"
     }
   },
-  "updated_at": "2026-12-24T10:53:56.329386+00:00"
+  "updated_at": "2026-12-25T06:24:15.398237+00:00"
 }
