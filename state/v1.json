@@ -1,5 +1,5 @@
 {
-  "generation": 24,
+  "generation": 25,
   "schema_version": 1,
   "state": {
     "ferrari-sf90-stradale-23075648_411033": {
@@ -26,6 +26,18 @@
       },
       "stock_status": "in_stock"
     },
+    "nissan-skyline-ht-2000gt-x-24776061_411033": {
+      "delivery": {
+        "telegram": {
+          "attempts": 1,
+          "delivered": true,
+          "delivered_at": "2026-12-25T17:12:49.470587+00:00",
+          "last_attempt_at": "2026-12-25T17:12:49.470587+00:00",
+          "next_retry_at": null
+        }
+      },
+      "stock_status": "in_stock"
+    },
     "porsche-928s-1983-23074617_411033": {
       "delivery": {
         "telegram": {
@@ -39,5 +51,5 @@
       "stock_status": "in_stock"
     }
   },
-  "updated_at": "2026-12-25T17:12:45.208204+00:00"
+  "updated_at": "2026-12-25T17:12:50.499503+00:00"
 }
