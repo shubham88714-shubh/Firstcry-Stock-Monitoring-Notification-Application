@@ -1,5 +1,10 @@
 schema_version: 1
 products:
+  - id: test-babyhug-diapers-xl-9356371
+    title: "TEST - Babyhug Advanced Pant Style Diapers XL (112 pcs)"
+    url: "https://www.firstcry.com/babyhug/babyhug-advanced-pant-style-diapers-extra-large-xl-size-monthly-box-pack-112-pieces-honeycomb-technology-cottony-soft-diaper-with-3d-leak-guard-latex-and-alcohol-free-anti-rash-and-gentle/9356371/product-detail"
+    pincode: "411033"
+
   - id: oracle-red-bull-f1-22-24961455-f1
     title: "Hot Wheels Premium F1 Race Team Oracle Red Bull Racing #22 Die cast toy car -Navy Blue"
     url: "https://www.firstcry.com/hot-wheels/hot-wheels-premium-f1-race-team-oracle-red-bull-racing-22-die-cast-toy-car-navy-blue/24961455/product-detail"
