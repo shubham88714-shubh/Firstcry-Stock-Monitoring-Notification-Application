@@ -1,5 +1,5 @@
 {
-  "generation": 28,
+  "generation": 29,
   "schema_version": 1,
   "state": {
     "audi-sport-quattro-84-25053200_411033": {
@@ -74,6 +74,18 @@
       },
       "stock_status": "in_stock"
     },
+    "porsche-911-gt3-rs-cyan-25045656_411033": {
+      "delivery": {
+        "telegram": {
+          "attempts": 1,
+          "delivered": true,
+          "delivered_at": "2026-12-25T17:13:12.133644+00:00",
+          "last_attempt_at": "2026-12-25T17:13:12.133644+00:00",
+          "next_retry_at": null
+        }
+      },
+      "stock_status": "in_stock"
+    },
     "porsche-928s-1983-23074617_411033": {
       "delivery": {
         "telegram": {
@@ -87,5 +99,5 @@
       "stock_status": "in_stock"
     }
   },
-  "updated_at": "2026-12-25T17:13:07.816139+00:00"
+  "updated_at": "2026-12-25T17:13:13.158719+00:00"
 }
