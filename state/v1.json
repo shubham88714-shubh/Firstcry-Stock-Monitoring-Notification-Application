@@ -1,6 +1,11 @@
 {
-  "generation": 16,
+  "generation": 17,
   "schema_version": 1,
-  "state": {},
-  "updated_at": "2026-12-25T06:29:18.335101+00:00"
+  "state": {
+    "oracle-red-bull-f1-22-24961455-f1_411033": {
+      "delivery": {},
+      "stock_status": "out_of_stock"
+    }
+  },
+  "updated_at": "2026-12-25T06:29:20.477511+00:00"
 }
