@@ -1,48 +1,7 @@
 schema_version: 1
 products:
-  - id: nissan-skyline-bnr34-25045161
-    title: "Hot Wheels Nissan Skyline GT-R (BNR34) - HW J-Imports 199/250 Black"
-    url: "https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-gt-rbnr34-die-cast-car-from-hw-j-importss-series-199-250-black/25045161/product-detail"
-    pincode: "411033"
-
-  - id: porsche-928s-1983-23074617
-    title: "Hot Wheels 1983 Porsche 928S 171/250 Black"
-    url: "https://www.firstcry.com/hot-wheels/hot-wheels-free-wheel-die-cast-1983-porsche-928s-171-250-toy-car-black/23074617/product-detail"
-    pincode: "411033"
-
-  - id: ferrari-sf90-stradale-23075648
-    title: "Hot Wheels Ferrari SF90 Stradale 41/250 Black"
-    url: "https://www.firstcry.com/hot-wheels/hot-wheels-ferrari-sf90-stradale-41-250-die-cast-toy-car-black/23075648/product-detail"
-    pincode: "411033"
-
-  - id: nissan-skyline-ht-2000gt-x-24776061
-    title: "Hot Wheels Nissan Skyline HT 2000GT-X 244/250 Black"
-    url: "https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-ht-2000gt-x-244-250-toy-car-black/24776061/product-detail"
-    pincode: "411033"
-
-  - id: mclaren-w1-24775936
-    title: "Hot Wheels McLaren W1 74/250 Green"
-    url: "https://www.firstcry.com/hot-wheels/hot-wheels-die-cast-toy-car-mclaren-w1-74-250-green/24775936/product-detail"
-    pincode: "411033"
-
-  - id: dodge-dart-68-25045674
-    title: "Hot Wheels '68 Dodge Dart Dark Blue"
-    url: "https://www.firstcry.com/hot-wheels/hot-wheels-68-dodge-dart-die-cast-car-dark-blue/25045674/product-detail"
-    pincode: "411033"
-
-  - id: lincoln-continental-64-25045679
-    title: "Hot Wheels '64 Lincoln Continental - Best in Class 38/250 Purple"
-    url: "https://www.firstcry.com/hot-wheels/hot-wheels-64-lincoln-continental-die-cast-model-best-in-class-series-38-250-purple/25045679/product-detail"
-    pincode: "411033"
-
-  - id: audi-sport-quattro-84-25053200
-    title: "Hot Wheels '84 Audi Sport quattro - HW Dirt 2/250 Dark Green"
-    url: "https://www.firstcry.com/hot-wheels/hot-wheels-84-audi-sport-quattro-die-cast-car-hw-dirt-series-2-250-dark-green/25053200/product-detail"
-    pincode: "411033"
-
   - id: oracle-red-bull-f1-22-24961455
-    title: "Hot Wheels Premium F1 Oracle Red Bull Racing #22 Navy Blue"
+    title: "Hot Wheels Premium F1 Race Team Oracle Red Bull Racing #22 Die cast toy car -Navy Blue"
     url: "https://www.firstcry.com/hot-wheels/hot-wheels-premium-f1-race-team-oracle-red-bull-racing-22-die-cast-toy-car-navy-blue/24961455/product-detail"
     pincode: "411033"
-
 delay_between_requests: 3
