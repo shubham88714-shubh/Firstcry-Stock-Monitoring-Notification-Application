@@ -1,31 +1,6 @@
 {
-  "generation": 20,
+  "generation": 21,
   "schema_version": 1,
-  "state": {
-    "oracle-red-bull-f1-22-24961455-f1_411033": {
-      "delivery": {
-        "telegram": {
-          "attempts": 1,
-          "delivered": true,
-          "delivered_at": "2026-12-25T08:37:01.116395+00:00",
-          "last_attempt_at": "2026-12-25T08:37:01.116395+00:00",
-          "next_retry_at": null
-        }
-      },
-      "stock_status": "in_stock"
-    },
-    "test-babyhug-diapers-xl-9356371_411033": {
-      "delivery": {
-        "telegram": {
-          "attempts": 1,
-          "delivered": true,
-          "delivered_at": "2026-12-25T08:36:55.290574+00:00",
-          "last_attempt_at": "2026-12-25T08:36:55.290574+00:00",
-          "next_retry_at": null
-        }
-      },
-      "stock_status": "in_stock"
-    }
-  },
-  "updated_at": "2026-12-25T08:37:01.842138+00:00"
+  "state": {},
+  "updated_at": "2026-12-25T17:12:31.982780+00:00"
 }
