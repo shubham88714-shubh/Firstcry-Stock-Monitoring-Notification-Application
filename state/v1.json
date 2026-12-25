@@ -1,5 +1,5 @@
 {
-  "generation": 29,
+  "generation": 30,
   "schema_version": 1,
   "state": {
     "audi-sport-quattro-84-25053200_411033": {
@@ -21,6 +21,18 @@
           "delivered": true,
           "delivered_at": "2026-12-25T17:12:44.090125+00:00",
           "last_attempt_at": "2026-12-25T17:12:44.090125+00:00",
+          "next_retry_at": null
+        }
+      },
+      "stock_status": "in_stock"
+    },
+    "ford-gt40-mid-engines-black-25052763_411033": {
+      "delivery": {
+        "telegram": {
+          "attempts": 1,
+          "delivered": true,
+          "delivered_at": "2026-12-25T17:13:17.779819+00:00",
+          "last_attempt_at": "2026-12-25T17:13:17.779819+00:00",
           "next_retry_at": null
         }
       },
@@ -99,5 +111,5 @@
       "stock_status": "in_stock"
     }
   },
-  "updated_at": "2026-12-25T17:13:13.158719+00:00"
+  "updated_at": "2026-12-25T17:13:18.773105+00:00"
 }
