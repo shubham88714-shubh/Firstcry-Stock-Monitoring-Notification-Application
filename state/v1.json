@@ -1,5 +1,5 @@
 {
-  "generation": 25,
+  "generation": 26,
   "schema_version": 1,
   "state": {
     "ferrari-sf90-stradale-23075648_411033": {
@@ -9,6 +9,18 @@
           "delivered": true,
           "delivered_at": "2026-12-25T17:12:44.090125+00:00",
           "last_attempt_at": "2026-12-25T17:12:44.090125+00:00",
+          "next_retry_at": null
+        }
+      },
+      "stock_status": "in_stock"
+    },
+    "mclaren-w1-24775936_411033": {
+      "delivery": {
+        "telegram": {
+          "attempts": 1,
+          "delivered": true,
+          "delivered_at": "2026-12-25T17:12:55.291188+00:00",
+          "last_attempt_at": "2026-12-25T17:12:55.291188+00:00",
           "next_retry_at": null
         }
       },
@@ -51,5 +63,5 @@
       "stock_status": "in_stock"
     }
   },
-  "updated_at": "2026-12-25T17:12:50.499503+00:00"
+  "updated_at": "2026-12-25T17:12:56.333632+00:00"
 }
