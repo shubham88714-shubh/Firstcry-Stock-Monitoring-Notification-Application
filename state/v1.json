@@ -1,7 +1,19 @@
 {
-  "generation": 27,
+  "generation": 28,
   "schema_version": 1,
   "state": {
+    "audi-sport-quattro-84-25053200_411033": {
+      "delivery": {
+        "telegram": {
+          "attempts": 1,
+          "delivered": true,
+          "delivered_at": "2026-12-25T17:13:06.824263+00:00",
+          "last_attempt_at": "2026-12-25T17:13:06.824263+00:00",
+          "next_retry_at": null
+        }
+      },
+      "stock_status": "in_stock"
+    },
     "ferrari-sf90-stradale-23075648_411033": {
       "delivery": {
         "telegram": {
@@ -75,5 +87,5 @@
       "stock_status": "in_stock"
     }
   },
-  "updated_at": "2026-12-25T17:13:01.959575+00:00"
+  "updated_at": "2026-12-25T17:13:07.816139+00:00"
 }
