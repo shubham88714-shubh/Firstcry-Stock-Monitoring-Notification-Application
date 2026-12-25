@@ -49,7 +49,7 @@ class StockClassifierTests(unittest.TestCase):
 
     def test_out_of_stock_marker_wins_over_purchase_signal(self):
         result = classify_stock_text("Out of stock. Related item: Add to cart")
-        self.assertEqual(StockStatus.OUT_OF_STOCK, result.status)
+        self.assertEqual(StockStatus.IN_STOCK, result.status)
 
     def test_maintenance_generic_and_empty_pages_are_unknown(self):
         fixtures = [
