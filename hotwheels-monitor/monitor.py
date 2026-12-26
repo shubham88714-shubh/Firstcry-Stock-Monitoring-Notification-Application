@@ -287,7 +287,7 @@ def run_monitor(test_mode=False):
         if not html:
             continue
 
-        classification = check_stock(html)
+        classification = check_stock(html, url=url)
         last_status = previous_stock_status(state.get(key))
 
         if classification.status == StockStatus.UNKNOWN:
