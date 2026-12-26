@@ -145,7 +145,7 @@ def _classify_from_json_ld(html: str, expected_sku: str | None = None) -> StockC
 def classify_stock_html(html: str, url: str | None = None) -> StockClassification:
     """Prefer exact-SKU JSON-LD availability; fall back to visible text."""
     if not html or not html.strip():
-        return StockClassification(StockStatus.UNKNOWN, "empty_page")
+        return StockClassification(StockStatus.UNKNOWN, "no_matching_schema_sku")
 
     expected_sku = _extract_url_product_id(url)
     schema_result = _classify_from_json_ld(html, expected_sku=expected_sku)
