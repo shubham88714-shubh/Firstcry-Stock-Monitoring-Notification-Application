@@ -1,5 +1,5 @@
 {
-  "generation": 6,
+  "generation": 7,
   "schema_version": 1,
   "state": {
     "ferrari-sf90-stradale-23075648_411033": {
@@ -9,6 +9,18 @@
           "delivered": true,
           "delivered_at": "2026-12-26T10:30:37.831239+00:00",
           "last_attempt_at": "2026-12-26T10:30:37.831239+00:00",
+          "next_retry_at": null
+        }
+      },
+      "stock_status": "in_stock"
+    },
+    "lincoln-continental-64-25045679_411033": {
+      "delivery": {
+        "telegram": {
+          "attempts": 1,
+          "delivered": true,
+          "delivered_at": "2026-12-26T10:30:54.553067+00:00",
+          "last_attempt_at": "2026-12-26T10:30:54.553067+00:00",
           "next_retry_at": null
         }
       },
@@ -63,5 +75,5 @@
       "stock_status": "in_stock"
     }
   },
-  "updated_at": "2026-12-26T10:30:49.756278+00:00"
+  "updated_at": "2026-12-26T10:30:57.936443+00:00"
 }
