@@ -6,6 +6,7 @@ import re
 from dataclasses import dataclass
 from enum import Enum
 from html.parser import HTMLParser
+import json
 
 
 class StockStatus(str, Enum):
@@ -101,10 +102,56 @@ class _VisibleTextParser(HTMLParser):
             self.parts.append(data)
 
 
-def classify_stock_html(html: str) -> StockClassification:
-    """Extract visible text and classify it; parser errors remain unknown."""
+def _extract_url_product_id(url: str | None) -> str | None:
+    if not url:
+        return None
+    match = re.search(r"/(\d+)/product-detail", url)
+    return match.group(1) if match else None
+
+
+def _classify_from_json_ld(html: str, expected_sku: str | None = None) -> StockClassification | None:
+    """Check schema.org Product offer availability when SKU matches the requested URL."""
+    match = re.search(
+        r'<script[^>]*id=["\']scriptschema["\'][^>]*>(.*?)</script>',
+        html,
+        re.DOTALL | re.IGNORECASE,
+    )
+    if not match:
+        return None
+    try:
+        data = json.loads(match.group(1).strip())
+    except (ValueError, TypeError):
+        return None
+
+    nodes = data.get("@graph", []) if isinstance(data, dict) else []
+    for node in nodes:
+        if not isinstance(node, dict) or node.get("@type") != "Product":
+            continue
+        sku = str(node.get("sku") or "").strip()
+        if expected_sku and sku and sku != expected_sku:
+            return StockClassification(
+                StockStatus.UNKNOWN,
+                f"schema_sku_mismatch:{sku}!={expected_sku}",
+            )
+        offers = node.get("offers") or {}
+        availability = str(offers.get("availability") or "").lower()
+        if "instock" in availability:
+            return StockClassification(StockStatus.IN_STOCK, "schema_in_stock", availability)
+        if "outofstock" in availability or "soldout" in availability:
+            return StockClassification(StockStatus.OUT_OF_STOCK, "schema_out_of_stock", availability)
+    return None
+
+
+def classify_stock_html(html: str, url: str | None = None) -> StockClassification:
+    """Prefer exact-SKU JSON-LD availability; fall back to visible text."""
     if not html or not html.strip():
         return StockClassification(StockStatus.UNKNOWN, "empty_page")
+
+    expected_sku = _extract_url_product_id(url)
+    schema_result = _classify_from_json_ld(html, expected_sku=expected_sku)
+    if schema_result is not None:
+        return schema_result
+
     try:
         parser = _VisibleTextParser()
         parser.feed(html)
