@@ -288,6 +288,14 @@ def run_monitor(test_mode=False):
             continue
 
         classification = check_stock(html, url=url)
+        logging.info(
+            "Result for %s: %s (reason=%s, matched=%r)",
+            title,
+            classification.status.value,
+            classification.reason,
+            classification.matched_phrase,
+        )
+
         last_status = previous_stock_status(state.get(key))
 
         if classification.status == StockStatus.UNKNOWN:
