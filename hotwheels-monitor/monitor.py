@@ -108,9 +108,9 @@ def fetch_html(url, pincode):
         logging.warning("Failed to fetch %s: %s", url, e)
         return None
 
-def check_stock(html):
+def check_stock(html, url=None):
     """Return the shared tri-state classification for product HTML."""
-    return classify_stock_html(html)
+    return classify_stock_html(html, url=url)
 
 
 def previous_stock_status(entry):
