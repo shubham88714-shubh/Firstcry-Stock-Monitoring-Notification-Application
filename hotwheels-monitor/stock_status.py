@@ -143,23 +143,17 @@ def _classify_from_json_ld(html: str, expected_sku: str | None = None) -> StockC
 
 
 def classify_stock_html(html: str, url: str | None = None) -> StockClassification:
-    """Prefer exact-SKU JSON-LD availability; fall back to visible text."""
+    """Prefer exact-SKU JSON-LD availability; return unknown if unverifiable."""
     if not html or not html.strip():
-        return StockClassification(StockStatus.UNKNOWN, "no_matching_schema_sku")
+        return StockClassification(StockStatus.UNKNOWN, "empty_page")
 
     expected_sku = _extract_url_product_id(url)
     schema_result = _classify_from_json_ld(html, expected_sku=expected_sku)
     if schema_result is not None:
         return schema_result
 
-    try:
-        parser = _VisibleTextParser()
-        parser.feed(html)
-        parser.close()
-        text = " ".join(parser.parts)
-    except Exception:
-        return StockClassification(StockStatus.UNKNOWN, "html_parse_error")
-    return classify_stock_text(text)
+    return StockClassification(StockStatus.UNKNOWN, "no_matching_schema_sku")
+
 
 
 def coerce_stock_status(value: object) -> StockStatus:
